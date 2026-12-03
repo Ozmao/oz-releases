@@ -1,2 +1,17 @@
-# oz-releases
-Collection of all my release repos to easy share them quickly
+# Ozmao – Downloads
+
+All my apps in one place. Click a link to get the latest version.
+
+| App | What it is | Platforms | Download |
+|---|---|---|---|
+| **StreamBot** | Twitch and YouTube chatbot with a control panel. Updates itself. | Windows | [⬇ Latest release](https://github.com/Ozmao/StreamBot-releases/releases/latest) |
+| **FF Randomizer** | Randomizer for Final Fantasy I–XV on PC (Steam), incl. FF7 Remake Intergrade and Rebirth. Seeds, races and spoiler logs. | Windows | [⬇ Latest release](https://github.com/Ozmao/ffrando-releases/releases/latest) |
+| **ScreenSplit** | Speedrun timer with an autosplitter that watches the screen – no game hooks or scripts. Updates itself. | Windows, Linux | [⬇ Latest release](https://github.com/Ozmao/screensplit-releases/releases/latest) |
+
+## More info
+
+Each app has its own page with install steps, screenshots and the full changelog:
+
+- StreamBot → [Ozmao/StreamBot-releases](https://github.com/Ozmao/StreamBot-releases)
+- FF Randomizer → [Ozmao/ffrando-releases](https://github.com/Ozmao/ffrando-releases)
+- ScreenSplit → [Ozmao/screensplit-releases](https://github.com/Ozmao/screensplit-releases)
