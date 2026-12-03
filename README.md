@@ -7,6 +7,8 @@ All my apps in one place. Click a link to get the latest version.
 | **StreamBot** | Twitch and YouTube chatbot with a control panel. Updates itself. | Windows | [⬇ Latest release](https://github.com/Ozmao/StreamBot-releases/releases/latest) |
 | **FF Randomizer** | Randomizer for Final Fantasy I–XV on PC (Steam), incl. FF7 Remake Intergrade and Rebirth. Seeds, races and spoiler logs. | Windows | [⬇ Latest release](https://github.com/Ozmao/ffrando-releases/releases/latest) |
 | **ScreenSplit** | Speedrun timer with an autosplitter that watches the screen – no game hooks or scripts. Updates itself. | Windows, Linux | [⬇ Latest release](https://github.com/Ozmao/screensplit-releases/releases/latest) |
+| **Tunedeck** | Music player for your own music files, CDs (rips them to FLAC) and YouTube Music, all in one place. | Windows | [⬇ Latest release](https://github.com/Ozmao/tunedeck-releases/releases/latest) |
+| **ModTool** | Mod manager and save editor for Monster Hunter, Persona, Final Fantasy and more. Sets up the mod loaders for you. | Windows | [⬇ Latest release](https://github.com/Ozmao/modtool-releases/releases/latest) |
 
 ## More info
 
@@ -15,3 +17,5 @@ Each app has its own page with install steps, screenshots and the full changelog
 - StreamBot → [Ozmao/StreamBot-releases](https://github.com/Ozmao/StreamBot-releases)
 - FF Randomizer → [Ozmao/ffrando-releases](https://github.com/Ozmao/ffrando-releases)
 - ScreenSplit → [Ozmao/screensplit-releases](https://github.com/Ozmao/screensplit-releases)
+- Tunedeck → [Ozmao/tunedeck-releases](https://github.com/Ozmao/tunedeck-releases)
+- ModTool → [Ozmao/modtool-releases](https://github.com/Ozmao/modtool-releases)
