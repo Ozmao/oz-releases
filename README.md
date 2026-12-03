@@ -9,6 +9,8 @@ All my apps in one place. Click a link to get the latest version.
 | **ScreenSplit** | Speedrun timer with an autosplitter that watches the screen – no game hooks or scripts. Updates itself. | Windows, Linux | [⬇ Latest release](https://github.com/Ozmao/screensplit-releases/releases/latest) |
 | **Tunedeck** | Music player for your own music files, CDs (rips them to FLAC) and YouTube Music, all in one place. | Windows | [⬇ Latest release](https://github.com/Ozmao/tunedeck-releases/releases/latest) |
 | **ModTool** | Mod manager and save editor for Monster Hunter, Persona, Final Fantasy and more. Sets up the mod loaders for you. | Windows | [⬇ Latest release](https://github.com/Ozmao/modtool-releases/releases/latest) |
+| **Oz Script Dev** | Script editor with a server file manager (SFTP/FTP), a VS Code-style editor and a Claude chat that can edit your files. | Windows | [⬇ Latest release](https://github.com/Ozmao/oz-script-dev-releases/releases/latest) |
+| **oz FiveM dependencies** | `oz-lib` and `oz-ui`, the shared packages every `oz-*` FiveM script needs. For Qbox servers. | FiveM | [⬇ Latest release](https://github.com/Ozmao/oz-fivem-releases/releases/latest) |
 
 ## More info
 
@@ -19,3 +21,5 @@ Each app has its own page with install steps, screenshots and the full changelog
 - ScreenSplit → [Ozmao/screensplit-releases](https://github.com/Ozmao/screensplit-releases)
 - Tunedeck → [Ozmao/tunedeck-releases](https://github.com/Ozmao/tunedeck-releases)
 - ModTool → [Ozmao/modtool-releases](https://github.com/Ozmao/modtool-releases)
+- Oz Script Dev → [Ozmao/oz-script-dev-releases](https://github.com/Ozmao/oz-script-dev-releases)
+- oz FiveM dependencies → [Ozmao/oz-fivem-releases](https://github.com/Ozmao/oz-fivem-releases)
