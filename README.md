@@ -11,7 +11,7 @@ All my apps in one place. Click a link to get the latest version.
 | **ModTool** | Mod manager and save editor for Monster Hunter, Persona, Final Fantasy and more. Sets up the mod loaders for you. | Windows | 1.0.0 | [⬇ Latest release](https://github.com/Ozmao/modtool-releases/releases/latest) |
 | **Oz Script Dev** | Script editor with a server file manager (SFTP/FTP), a VS Code-style editor and a Claude chat that can edit your files. | Windows | 0.12.0 | [⬇ Latest release](https://github.com/Ozmao/oz-script-dev-releases/releases/latest) |
 | **Lean** | Browser that stays small when you leave it open for days: memory limits per tab, built-in ad blocking, Chrome extensions. | Windows | 1.0.0 | [⬇ Latest release](https://github.com/Ozmao/lean-releases/releases/latest) |
-| **AutoPlan** | Project planner that does the busywork: point it at a project folder and it builds the plan, dates and to-dos, and keeps them current. Updates itself. | Windows | 0.2.0 | [⬇ Latest release](https://github.com/Ozmao/AutoPlan-releases/releases/latest) |
+| **AutoPlan** | Project planner that does the busywork: point it at a project folder and it builds the plan, dates and to-dos, and keeps them current. Updates itself. | Windows | 0.3.0 | [⬇ Latest release](https://github.com/Ozmao/AutoPlan-releases/releases/latest) |
 | **oz FiveM dependencies** | `oz-lib` and `oz-ui`, the shared packages every `oz-*` FiveM script needs. For Qbox servers. | FiveM | 2026.12.03 | [⬇ Latest release](https://github.com/Ozmao/oz-fivem-releases/releases/latest) |
 
 ## More info
