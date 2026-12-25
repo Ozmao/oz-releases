@@ -4,7 +4,7 @@ All my apps in one place. Click a link to get the latest version.
 
 | App | What it is | Platforms | Version | Download |
 |---|---|---|---|---|
-| **StreamBot** | Twitch and YouTube chatbot with a control panel. Updates itself. | Windows | 1.21.0 | [⬇ Latest release](https://github.com/Ozmao/StreamBot-releases/releases/latest) |
+| **StreamBot** | Twitch and YouTube chatbot with a control panel. Updates itself. | Windows | 1.22.0 | [⬇ Latest release](https://github.com/Ozmao/StreamBot-releases/releases/latest) |
 | **FF Randomizer** | Randomizer for Final Fantasy I–XV on PC (Steam), incl. FF7 Remake Intergrade and Rebirth. Seeds, races and spoiler logs. | Windows | 1.28.599 | [⬇ Latest release](https://github.com/Ozmao/ffrando-releases/releases/latest) |
 | **ScreenSplit** | Speedrun timer with an autosplitter that watches the screen – no game hooks or scripts. Updates itself. | Windows, Linux | 0.9.9 (Linux: 0.9.6) | [⬇ Latest release](https://github.com/Ozmao/screensplit-releases/releases/latest) |
 | **Tunedeck** | Music player for your own music files, CDs (rips them to FLAC) and YouTube Music, all in one place. | Windows | 0.1.0 | [⬇ Latest release](https://github.com/Ozmao/tunedeck-releases/releases/latest) |
