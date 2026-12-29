@@ -13,6 +13,7 @@ All my apps in one place. Click a link to get the latest version.
 | **Lean** | Browser that stays small when you leave it open for days: memory limits per tab, built-in ad blocking, Chrome extensions. | Windows | 1.0.0 | [⬇ Latest release](https://github.com/Ozmao/lean-releases/releases/latest) |
 | **AutoPlan** | Project planner that does the busywork: point it at a project folder and it builds the plan, dates and to-dos, and keeps them current. Updates itself. | Windows | 0.4.0 | [⬇ Latest release](https://github.com/Ozmao/AutoPlan-releases/releases/latest) |
 | **oz FiveM dependencies** | `oz-lib` and `oz-ui`, the shared packages every `oz-*` FiveM script needs. For Qbox servers. | FiveM | 2026.12.03 | [⬇ Latest release](https://github.com/Ozmao/oz-fivem-releases/releases/latest) |
+| **Suikoden V Native** | Suikoden V (PS2) as a native Windows program, built on your PC from your own copy of the game: 16:9, up to 4× resolution, your own controller layout. Updates itself. | Windows | 0.2.0 | [⬇ Latest release](https://github.com/Ozmao/SuikodenV-Native-releases/releases/latest) |
 
 ## More info
 
@@ -27,3 +28,4 @@ Each app has its own page with install steps, screenshots and the full changelog
 - Lean → [Ozmao/lean-releases](https://github.com/Ozmao/lean-releases)
 - AutoPlan → [Ozmao/AutoPlan-releases](https://github.com/Ozmao/AutoPlan-releases)
 - oz FiveM dependencies → [Ozmao/oz-fivem-releases](https://github.com/Ozmao/oz-fivem-releases)
+- Suikoden V Native → [Ozmao/SuikodenV-Native-releases](https://github.com/Ozmao/SuikodenV-Native-releases)
